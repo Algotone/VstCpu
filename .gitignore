@@ -1,0 +1,5 @@
+# CMake build output (several GB; rebuilt from source)
+build/
+out/
+.vs/
+*.user
