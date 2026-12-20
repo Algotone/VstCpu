@@ -38,3 +38,8 @@ build\RackTest_artefacts\Release\RackTest.exe "C:\Program Files\Common Files\VST
 
 Loads the given plug-ins into the rack, runs audio through them, and checks the meters,
 bypass / solo, reordering and state save / restore.
+
+## License
+
+GNU Affero General Public License v3.0 – see [LICENSE](LICENSE). VstCpu is built with
+[JUCE](https://juce.com), which is used here under its AGPLv3 option.
